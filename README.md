@@ -4,9 +4,9 @@
 **Research Summary:** [One-Page Research Summary (PDF)](docs/research_summary_prompt_injection_audit.pdf)
 
 This repository contains the evaluation pipeline, causal ablation experiments, boundary stress tests, and ONNX INT8 deployment audit for lightweight multilingual prompt-injection classifiers (`XLM-RoBERTa-base`, `mDeBERTa-v3-base`, `Llama-Prompt-Guard-2`, and `ProtectAI-DeBERTa-v3`).
-**ONNX Model Artifacts (FP32 / INT8):** [huggingface.co/ahmadahmad123a123a/eu-guardrail-slm-onnx](https://huggingface.co/ahmadahmad123a123a/eu-guardrail-slm-onnx)
----
 
+---
+**ONNX Model Artifacts (FP32 / INT8):** [huggingface.co/ahmadahmad123a123a/eu-guardrail-slm-onnx](https://huggingface.co/ahmadahmad123a123a/eu-guardrail-slm-onnx)
 ## Key Findings
 
 All models are evaluated under a unified sliding-window protocol (`chunk256`, `stride=128`, raw softmax `T=1.0`) with operating thresholds (`tau_fpr5`) frozen on `v2.1/val` (`n=570`) and tested out-of-distribution on `ood_frozen.jsonl` (`n=1,548`).
