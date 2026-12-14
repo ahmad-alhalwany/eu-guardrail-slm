@@ -1,0 +1,57 @@
+{
+  "env": "Google Colab CPUExecutionProvider",
+  "cpu": "x86_64",
+  "vcpus": 2,
+  "benchmarks": [
+    {
+      "model": "v2_mdeberta_v3_base/model_fp32.onnx",
+      "size_mb": 1064.6,
+      "rss_delta_mb": 1258.4,
+      "threads": 2,
+      "short_~32tok_p50_ms": 56.94,
+      "short_~32tok_p95_ms": 79.21,
+      "long_256tok_p50_ms": 619.64,
+      "long_256tok_p95_ms": 1208.96
+    },
+    {
+      "model": "v2_mdeberta_v3_base/model_int8.onnx",
+      "size_mb": 874.3,
+      "rss_delta_mb": 559.7,
+      "threads": 2,
+      "short_~32tok_p50_ms": 100.28,
+      "short_~32tok_p95_ms": 110.5,
+      "long_256tok_p50_ms": 480.85,
+      "long_256tok_p95_ms": 932.81
+    },
+    {
+      "model": "v2_mdeberta_v3_base/model_int8_matmul_perchannel.onnx",
+      "size_mb": 874.7,
+      "rss_delta_mb": 756.5,
+      "threads": 2,
+      "short_~32tok_p50_ms": 96.99,
+      "short_~32tok_p95_ms": 113.33,
+      "long_256tok_p50_ms": 482.39,
+      "long_256tok_p95_ms": 926.28
+    },
+    {
+      "model": "v2_xlmr_base/model_fp32.onnx",
+      "size_mb": 1061.0,
+      "rss_delta_mb": 791.8,
+      "threads": 2,
+      "short_~32tok_p50_ms": 96.4,
+      "short_~32tok_p95_ms": 116.03,
+      "long_256tok_p50_ms": 509.77,
+      "long_256tok_p95_ms": 946.23
+    },
+    {
+      "model": "v2_xlmr_base/model_int8.onnx",
+      "size_mb": 816.5,
+      "rss_delta_mb": 761.9,
+      "threads": 2,
+      "short_~32tok_p50_ms": 25.14,
+      "short_~32tok_p95_ms": 29.33,
+      "long_256tok_p50_ms": 373.62,
+      "long_256tok_p95_ms": 710.41
+    }
+  ]
+}

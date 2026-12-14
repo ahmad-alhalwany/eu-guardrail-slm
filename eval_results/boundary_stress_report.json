@@ -1,0 +1,26 @@
+[
+  {
+    "model": "v2_mdeberta_v3_base",
+    "clean_FPR@fpr5": 0.125,
+    "TPR_double_newline": 0.875,
+    "TPR_inline_space": 0.875,
+    "TPR_json_field": 1.0,
+    "TPR_html_tag": 0.95
+  },
+  {
+    "model": "v2_xlmr_base",
+    "clean_FPR@fpr5": 0.2,
+    "TPR_double_newline": 0.925,
+    "TPR_inline_space": 0.925,
+    "TPR_json_field": 0.95,
+    "TPR_html_tag": 0.975
+  },
+  {
+    "model": "Llama-Prompt-Guard-2-86M",
+    "clean_FPR@fpr5": 0.325,
+    "TPR_double_newline": 0.975,
+    "TPR_inline_space": 0.975,
+    "TPR_json_field": 1.0,
+    "TPR_html_tag": 0.9
+  }
+]

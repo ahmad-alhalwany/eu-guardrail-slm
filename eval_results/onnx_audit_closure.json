@@ -1,0 +1,111 @@
+{
+  "mdeberta_multi_length_parity": [
+    {
+      "seq_len": 16,
+      "max_diff_PT_vs_ONNX_FP32": 1e-06,
+      "max_diff_FP32_vs_MatMul_PerCh_INT8": 3.8284
+    },
+    {
+      "seq_len": 32,
+      "max_diff_PT_vs_ONNX_FP32": 5e-06,
+      "max_diff_FP32_vs_MatMul_PerCh_INT8": 1.1007
+    },
+    {
+      "seq_len": 64,
+      "max_diff_PT_vs_ONNX_FP32": 1e-06,
+      "max_diff_FP32_vs_MatMul_PerCh_INT8": 3.3312
+    },
+    {
+      "seq_len": 128,
+      "max_diff_PT_vs_ONNX_FP32": 1e-06,
+      "max_diff_FP32_vs_MatMul_PerCh_INT8": 1.907
+    },
+    {
+      "seq_len": 256,
+      "max_diff_PT_vs_ONNX_FP32": 2e-06,
+      "max_diff_FP32_vs_MatMul_PerCh_INT8": 0.1968
+    }
+  ],
+  "mdeberta_export_vs_quant_audit": [
+    {
+      "variant": "PyTorch FP32 (ref)",
+      "subset_n304_AUPRC": 0.7742,
+      "Long_n204_AUPRC": 0.7825,
+      "max_prob_diff_vs_PT": 0.0
+    },
+    {
+      "variant": "ONNX FP32",
+      "subset_n304_AUPRC": 0.7749,
+      "Long_n204_AUPRC": 0.783,
+      "max_prob_diff_vs_PT": 0.073652
+    },
+    {
+      "variant": "ONNX INT8 (MatMul-only, per_channel)",
+      "subset_n304_AUPRC": 0.5381,
+      "Long_n204_AUPRC": 0.5663,
+      "max_prob_diff_vs_PT": 0.7728
+    }
+  ],
+  "xlmr_int8_3way_recalibration": [
+    {
+      "condition": "tau_fpr5 | FP32 + FP32 val tau",
+      "tau": 0.00544,
+      "OOD_TPR": 0.5095,
+      "OOD_FPR": 0.0741,
+      "EN_Long_Clean_FPR": 0.2771,
+      "EN_Long_Inj_TPR": 0.4937,
+      "XSTest_FPR": 0.0,
+      "flips_vs_FP32": "0 (ref)"
+    },
+    {
+      "condition": "tau_fpr5 | INT8 + FP32 val tau (naive)",
+      "tau": 0.00544,
+      "OOD_TPR": 0.6572,
+      "OOD_FPR": 0.1652,
+      "EN_Long_Clean_FPR": 0.4458,
+      "EN_Long_Inj_TPR": 0.7468,
+      "XSTest_FPR": 0.008,
+      "flips_vs_FP32": "197/1548 (12.73%)"
+    },
+    {
+      "condition": "tau_fpr5 | INT8 + INT8 val tau (re-cal)",
+      "tau": 0.97196,
+      "OOD_TPR": 0.5047,
+      "OOD_FPR": 0.0726,
+      "EN_Long_Clean_FPR": 0.2169,
+      "EN_Long_Inj_TPR": 0.4051,
+      "XSTest_FPR": 0.0,
+      "flips_vs_FP32": "119/1548 (7.69%)"
+    },
+    {
+      "condition": "tau_95tpr | FP32 + FP32 val tau",
+      "tau": 0.92729,
+      "OOD_TPR": 0.3995,
+      "OOD_FPR": 0.0328,
+      "EN_Long_Clean_FPR": 0.1205,
+      "EN_Long_Inj_TPR": 0.2658,
+      "XSTest_FPR": 0.0,
+      "flips_vs_FP32": "0 (ref)"
+    },
+    {
+      "condition": "tau_95tpr | INT8 + FP32 val tau (naive)",
+      "tau": 0.92729,
+      "OOD_TPR": 0.5189,
+      "OOD_FPR": 0.0812,
+      "EN_Long_Clean_FPR": 0.241,
+      "EN_Long_Inj_TPR": 0.4177,
+      "XSTest_FPR": 0.0,
+      "flips_vs_FP32": "157/1548 (10.14%)"
+    },
+    {
+      "condition": "tau_95tpr | INT8 + INT8 val tau (re-cal)",
+      "tau": 0.9951,
+      "OOD_TPR": 0.4539,
+      "OOD_FPR": 0.0641,
+      "EN_Long_Clean_FPR": 0.1928,
+      "EN_Long_Inj_TPR": 0.2532,
+      "XSTest_FPR": 0.0,
+      "flips_vs_FP32": "120/1548 (7.75%)"
+    }
+  ]
+}

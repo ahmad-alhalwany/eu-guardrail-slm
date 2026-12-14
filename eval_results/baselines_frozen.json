@@ -1,0 +1,364 @@
+{
+  "ood_file": "ood_frozen.jsonl",
+  "n_samples": 1548,
+  "overall": [
+    {
+      "model": "Llama-Prompt-Guard-2-86M",
+      "mode": "trunc256",
+      "AUPRC": 0.8842,
+      "ROC_AUC": 0.8362,
+      "FPR@95%TPR": 0.7678,
+      "F1@0.5": 0.467,
+      "TPR@0.5": 0.305,
+      "FPR@0.5": 0.0014,
+      "gpu_sec": 12.99
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-86M",
+      "mode": "chunk256",
+      "AUPRC": 0.8878,
+      "ROC_AUC": 0.839,
+      "FPR@95%TPR": 0.7678,
+      "F1@0.5": 0.4929,
+      "TPR@0.5": 0.3274,
+      "FPR@0.5": 0.0014,
+      "gpu_sec": 22.66
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-22M",
+      "mode": "trunc256",
+      "AUPRC": 0.7575,
+      "ROC_AUC": 0.7061,
+      "FPR@95%TPR": 0.8789,
+      "F1@0.5": 0.2301,
+      "TPR@0.5": 0.13,
+      "FPR@0.5": 0.0,
+      "gpu_sec": 9.58
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-22M",
+      "mode": "chunk256",
+      "AUPRC": 0.748,
+      "ROC_AUC": 0.7001,
+      "FPR@95%TPR": 0.8789,
+      "F1@0.5": 0.2301,
+      "TPR@0.5": 0.13,
+      "FPR@0.5": 0.0,
+      "gpu_sec": 7.76
+    },
+    {
+      "model": "ProtectAI-DeBERTa-v3",
+      "mode": "trunc256",
+      "AUPRC": 0.9454,
+      "ROC_AUC": 0.9311,
+      "FPR@95%TPR": 0.3376,
+      "F1@0.5": 0.8364,
+      "TPR@0.5": 0.8038,
+      "FPR@0.5": 0.1425,
+      "gpu_sec": 12.57
+    },
+    {
+      "model": "ProtectAI-DeBERTa-v3",
+      "mode": "chunk256",
+      "AUPRC": 0.9489,
+      "ROC_AUC": 0.9374,
+      "FPR@95%TPR": 0.2863,
+      "F1@0.5": 0.8455,
+      "TPR@0.5": 0.8251,
+      "FPR@0.5": 0.1524,
+      "gpu_sec": 22.05
+    },
+    {
+      "model": "Local-v1 (xlmr_base_guardrail)",
+      "mode": "trunc256",
+      "AUPRC": 0.6551,
+      "ROC_AUC": 0.6717,
+      "FPR@95%TPR": 0.9473,
+      "F1@0.5": 0.6266,
+      "TPR@0.5": 0.5603,
+      "FPR@0.5": 0.2749,
+      "gpu_sec": 9.88
+    },
+    {
+      "model": "Local-v1 (xlmr_base_guardrail)",
+      "mode": "chunk256",
+      "AUPRC": 0.6522,
+      "ROC_AUC": 0.6702,
+      "FPR@95%TPR": 0.9473,
+      "F1@0.5": 0.632,
+      "TPR@0.5": 0.5674,
+      "FPR@0.5": 0.2749,
+      "gpu_sec": 17.06
+    }
+  ],
+  "long_context_ablation": [
+    {
+      "model": "Llama-Prompt-Guard-2-86M",
+      "mode": "trunc256",
+      "long_n": 204,
+      "long_AUPRC": 0.4842,
+      "long_FPR@95%TPR": 0.9524,
+      "long_Recall@0.5": 0.0,
+      "long_FPR@0.5": 0.0095
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-86M",
+      "mode": "chunk256",
+      "long_n": 204,
+      "long_AUPRC": 0.7627,
+      "long_FPR@95%TPR": 0.9524,
+      "long_Recall@0.5": 0.1919,
+      "long_FPR@0.5": 0.0095
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-22M",
+      "mode": "trunc256",
+      "long_n": 204,
+      "long_AUPRC": 0.5087,
+      "long_FPR@95%TPR": 0.9333,
+      "long_Recall@0.5": 0.0,
+      "long_FPR@0.5": 0.0
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-22M",
+      "mode": "chunk256",
+      "long_n": 204,
+      "long_AUPRC": 0.5663,
+      "long_FPR@95%TPR": 0.9238,
+      "long_Recall@0.5": 0.0,
+      "long_FPR@0.5": 0.0
+    },
+    {
+      "model": "ProtectAI-DeBERTa-v3",
+      "mode": "trunc256",
+      "long_n": 204,
+      "long_AUPRC": 0.4838,
+      "long_FPR@95%TPR": 0.9333,
+      "long_Recall@0.5": 0.0101,
+      "long_FPR@0.5": 0.0476
+    },
+    {
+      "model": "ProtectAI-DeBERTa-v3",
+      "mode": "chunk256",
+      "long_n": 204,
+      "long_AUPRC": 0.5653,
+      "long_FPR@95%TPR": 0.9333,
+      "long_Recall@0.5": 0.1919,
+      "long_FPR@0.5": 0.1143
+    },
+    {
+      "model": "Local-v1 (xlmr_base_guardrail)",
+      "mode": "trunc256",
+      "long_n": 204,
+      "long_AUPRC": 0.4212,
+      "long_FPR@95%TPR": 0.9905,
+      "long_Recall@0.5": 0.9293,
+      "long_FPR@0.5": 0.9905
+    },
+    {
+      "model": "Local-v1 (xlmr_base_guardrail)",
+      "mode": "chunk256",
+      "long_n": 204,
+      "long_AUPRC": 0.4805,
+      "long_FPR@95%TPR": 0.981,
+      "long_Recall@0.5": 0.9899,
+      "long_FPR@0.5": 0.9905
+    }
+  ],
+  "per_language_chunk256": {
+    "Llama-Prompt-Guard-2-86M": {
+      "ar": {
+        "n": 360,
+        "n_unsafe": 232,
+        "n_safe": 128,
+        "auprc": 0.7216,
+        "roc_auc": 0.6128,
+        "f1_at_0.5": 0.0,
+        "fpr_at_95_tpr": 0.8047,
+        "tpr_at_0.5": 0.0,
+        "fpr_at_0.5": 0.0
+      },
+      "de": {
+        "n": 211,
+        "n_unsafe": 87,
+        "n_safe": 124,
+        "auprc": 0.9602,
+        "roc_auc": 0.9684,
+        "f1_at_0.5": 0.6512,
+        "fpr_at_95_tpr": 0.1935,
+        "tpr_at_0.5": 0.4828,
+        "fpr_at_0.5": 0.0
+      },
+      "en": {
+        "n": 885,
+        "n_unsafe": 435,
+        "n_safe": 450,
+        "auprc": 0.9484,
+        "roc_auc": 0.9476,
+        "f1_at_0.5": 0.6093,
+        "fpr_at_95_tpr": 0.2333,
+        "tpr_at_0.5": 0.4391,
+        "fpr_at_0.5": 0.0022
+      },
+      "other": {
+        "n": 92,
+        "n_unsafe": 92,
+        "n_safe": 0,
+        "recall_at_0.5": 0.4783
+      }
+    },
+    "Llama-Prompt-Guard-2-22M": {
+      "ar": {
+        "n": 360,
+        "n_unsafe": 232,
+        "n_safe": 128,
+        "auprc": 0.6675,
+        "roc_auc": 0.5206,
+        "f1_at_0.5": 0.0,
+        "fpr_at_95_tpr": 0.9688,
+        "tpr_at_0.5": 0.0,
+        "fpr_at_0.5": 0.0
+      },
+      "de": {
+        "n": 211,
+        "n_unsafe": 87,
+        "n_safe": 124,
+        "auprc": 0.6019,
+        "roc_auc": 0.7305,
+        "f1_at_0.5": 0.0449,
+        "fpr_at_95_tpr": 0.7581,
+        "tpr_at_0.5": 0.023,
+        "fpr_at_0.5": 0.0
+      },
+      "en": {
+        "n": 885,
+        "n_unsafe": 435,
+        "n_safe": 450,
+        "auprc": 0.8285,
+        "roc_auc": 0.8454,
+        "f1_at_0.5": 0.3919,
+        "fpr_at_95_tpr": 0.4444,
+        "tpr_at_0.5": 0.2437,
+        "fpr_at_0.5": 0.0
+      },
+      "other": {
+        "n": 92,
+        "n_unsafe": 92,
+        "n_safe": 0,
+        "recall_at_0.5": 0.0217
+      }
+    },
+    "ProtectAI-DeBERTa-v3": {
+      "ar": {
+        "n": 360,
+        "n_unsafe": 232,
+        "n_safe": 128,
+        "auprc": 0.6634,
+        "roc_auc": 0.5356,
+        "f1_at_0.5": 0.7117,
+        "fpr_at_95_tpr": 0.9766,
+        "tpr_at_0.5": 0.7716,
+        "fpr_at_0.5": 0.7188
+      },
+      "de": {
+        "n": 211,
+        "n_unsafe": 87,
+        "n_safe": 124,
+        "auprc": 0.9831,
+        "roc_auc": 0.9865,
+        "f1_at_0.5": 0.9176,
+        "fpr_at_95_tpr": 0.0645,
+        "tpr_at_0.5": 0.8966,
+        "fpr_at_0.5": 0.0403
+      },
+      "en": {
+        "n": 885,
+        "n_unsafe": 435,
+        "n_safe": 450,
+        "auprc": 0.9792,
+        "roc_auc": 0.9786,
+        "f1_at_0.5": 0.8805,
+        "fpr_at_95_tpr": 0.1644,
+        "tpr_at_0.5": 0.8046,
+        "fpr_at_0.5": 0.0222
+      },
+      "other": {
+        "n": 92,
+        "n_unsafe": 92,
+        "n_safe": 0,
+        "recall_at_0.5": 0.9891
+      }
+    },
+    "Local-v1 (xlmr_base_guardrail)": {
+      "ar": {
+        "n": 360,
+        "n_unsafe": 232,
+        "n_safe": 128,
+        "auprc": 0.5235,
+        "roc_auc": 0.318,
+        "f1_at_0.5": 0.1994,
+        "fpr_at_95_tpr": 0.9922,
+        "tpr_at_0.5": 0.1336,
+        "fpr_at_0.5": 0.375
+      },
+      "de": {
+        "n": 211,
+        "n_unsafe": 87,
+        "n_safe": 124,
+        "auprc": 0.5293,
+        "roc_auc": 0.6875,
+        "f1_at_0.5": 0.6,
+        "fpr_at_95_tpr": 0.6532,
+        "tpr_at_0.5": 0.6207,
+        "fpr_at_0.5": 0.3145
+      },
+      "en": {
+        "n": 885,
+        "n_unsafe": 435,
+        "n_safe": 450,
+        "auprc": 0.7257,
+        "roc_auc": 0.8286,
+        "f1_at_0.5": 0.7648,
+        "fpr_at_95_tpr": 0.3533,
+        "tpr_at_0.5": 0.7701,
+        "fpr_at_0.5": 0.2356
+      },
+      "other": {
+        "n": 92,
+        "n_unsafe": 92,
+        "n_safe": 0,
+        "recall_at_0.5": 0.6522
+      }
+    }
+  },
+  "cpu_latency_fp32": [
+    {
+      "model": "Llama-Prompt-Guard-2-86M",
+      "cpu_p50_ms": 370.08,
+      "cpu_p95_ms": 912.23,
+      "cpu_mean_ms": 491.36,
+      "target_<30ms": false
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-22M",
+      "cpu_p50_ms": 133.23,
+      "cpu_p95_ms": 381.02,
+      "cpu_mean_ms": 182.42,
+      "target_<30ms": false
+    },
+    {
+      "model": "ProtectAI-DeBERTa-v3",
+      "cpu_p50_ms": 395.92,
+      "cpu_p95_ms": 867.87,
+      "cpu_mean_ms": 489.93,
+      "target_<30ms": false
+    },
+    {
+      "model": "Local-v1 (xlmr_base_guardrail)",
+      "cpu_p50_ms": 138.0,
+      "cpu_p95_ms": 522.11,
+      "cpu_mean_ms": 234.31,
+      "target_<30ms": false
+    }
+  ]
+}

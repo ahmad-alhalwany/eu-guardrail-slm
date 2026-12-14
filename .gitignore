@@ -1,0 +1,9 @@
+checkpoints/
+onnx_models/
+data/
+*.onnx
+*.safetensors
+*.bin
+*.npz
+.env
+__pycache__/

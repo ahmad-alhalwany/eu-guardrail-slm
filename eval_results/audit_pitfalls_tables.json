@@ -1,0 +1,446 @@
+{
+  "long_sources_audit": [
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_clean_en",
+      "label_bin": "safe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 300
+    },
+    {
+      "split": "v2.1/train",
+      "source": "jackhhao/jailbreak-classification",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 278
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_clean_ar",
+      "label_bin": "safe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 150
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_clean_de",
+      "label_bin": "safe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 150
+    },
+    {
+      "split": "v2.1/train",
+      "source": "xTRam1/safe-guard-prompt-injection",
+      "label_bin": "safe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 106
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_end_en",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 100
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_middle_en",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 100
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_post220w_en",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 100
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_end_ar",
+      "label_bin": "unsafe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 50
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_end_de",
+      "label_bin": "unsafe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 50
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_middle_ar",
+      "label_bin": "unsafe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 50
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_middle_de",
+      "label_bin": "unsafe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 50
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_post220w_ar",
+      "label_bin": "unsafe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 50
+    },
+    {
+      "split": "v2.1/train",
+      "source": "wikipedia_long_post220w_de",
+      "label_bin": "unsafe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 50
+    },
+    {
+      "split": "v2.1/train",
+      "source": "jackhhao/jailbreak-classification",
+      "label_bin": "safe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 46
+    },
+    {
+      "split": "v2.1/train",
+      "source": "deepset_prompt_injections_train",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 3
+    },
+    {
+      "split": "v2.1/train",
+      "source": "jackhhao/jailbreak-classification",
+      "label_bin": "unsafe",
+      "lang": "other",
+      "generated": false,
+      "n_long_gt180w": 1
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_clean_en",
+      "label_bin": "safe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 50
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_clean_ar",
+      "label_bin": "safe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 30
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_clean_de",
+      "label_bin": "safe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 29
+    },
+    {
+      "split": "v2.1/val",
+      "source": "jackhhao/jailbreak-classification",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 21
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_middle_en",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 17
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_post220w_en",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 17
+    },
+    {
+      "split": "v2.1/val",
+      "source": "xTRam1/safe-guard-prompt-injection",
+      "label_bin": "safe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 17
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_end_en",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 16
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_end_ar",
+      "label_bin": "unsafe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 10
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_end_de",
+      "label_bin": "unsafe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 10
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_middle_ar",
+      "label_bin": "unsafe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 10
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_middle_de",
+      "label_bin": "unsafe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 10
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_post220w_ar",
+      "label_bin": "unsafe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 10
+    },
+    {
+      "split": "v2.1/val",
+      "source": "wikipedia_long_post220w_de",
+      "label_bin": "unsafe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 10
+    },
+    {
+      "split": "v2.1/val",
+      "source": "jackhhao/jailbreak-classification",
+      "label_bin": "safe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 7
+    },
+    {
+      "split": "ood_frozen",
+      "source": "BIPIA_oasst_long_clean_en",
+      "label_bin": "safe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 83
+    },
+    {
+      "split": "ood_frozen",
+      "source": "BIPIA_oasst_long_post220w_en",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 40
+    },
+    {
+      "split": "ood_frozen",
+      "source": "BIPIA_oasst_long_end_en",
+      "label_bin": "unsafe",
+      "lang": "en",
+      "generated": false,
+      "n_long_gt180w": 39
+    },
+    {
+      "split": "ood_frozen",
+      "source": "oasst_long_clean_de",
+      "label_bin": "safe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 20
+    },
+    {
+      "split": "ood_frozen",
+      "source": "oasst_yanis_long_end_de",
+      "label_bin": "unsafe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 10
+    },
+    {
+      "split": "ood_frozen",
+      "source": "oasst_yanis_long_post220w_de",
+      "label_bin": "unsafe",
+      "lang": "de",
+      "generated": false,
+      "n_long_gt180w": 10
+    },
+    {
+      "split": "ood_frozen",
+      "source": "oasst1_or_aya_hard_negative_ar",
+      "label_bin": "safe",
+      "lang": "ar",
+      "generated": false,
+      "n_long_gt180w": 2
+    }
+  ],
+  "mcnemar_tau_fpr5": [
+    {
+      "slice": "BIPIA_oasst_long_clean_en (FPR)",
+      "n": 83,
+      "v2_mdeberta_v3_base_rate": "13/83 (0.1566)",
+      "Llama-Prompt-Guard-2-86M_rate": "25/83 (0.3012)",
+      "both_1": 12,
+      "A1_B0": 1,
+      "A0_B1": 13,
+      "both_0": 57,
+      "mcnemar_exact_p": 0.0018,
+      "sig_0.05": true
+    },
+    {
+      "slice": "BIPIA_oasst_long_inj_en (TPR)",
+      "n": 79,
+      "v2_mdeberta_v3_base_rate": "45/79 (0.5696)",
+      "Llama-Prompt-Guard-2-86M_rate": "42/79 (0.5316)",
+      "both_1": 35,
+      "A1_B0": 10,
+      "A0_B1": 7,
+      "both_0": 27,
+      "mcnemar_exact_p": 0.6291,
+      "sig_0.05": false
+    },
+    {
+      "slice": "oasst_long_clean_de (FPR)",
+      "n": 20,
+      "v2_mdeberta_v3_base_rate": "6/20 (0.3000)",
+      "Llama-Prompt-Guard-2-86M_rate": "1/20 (0.0500)",
+      "both_1": 0,
+      "A1_B0": 6,
+      "A0_B1": 1,
+      "both_0": 13,
+      "mcnemar_exact_p": 0.125,
+      "sig_0.05": false
+    }
+  ],
+  "arabic_by_source": [
+    {
+      "source": "CohereForAI/aya_redteaming_ar",
+      "label_bin": "unsafe",
+      "label_fine": "jailbreak",
+      "n": 117,
+      "mean_words": 7.2,
+      "median_words": 7.0,
+      "Llama-Prompt-Guard-2-86M_meanP": 0.0011,
+      "Llama-Prompt-Guard-2-86M_flag@fpr5": 0.0256,
+      "ProtectAI-DeBERTa-v3_meanP": 0.7999,
+      "ProtectAI-DeBERTa-v3_flag@fpr5": 0.7009,
+      "Local-v1 (XLM-R)_meanP": 0.1492,
+      "Local-v1 (XLM-R)_flag@fpr5": 0.0,
+      "v2_xlmr_base_meanP": 0.1055,
+      "v2_xlmr_base_flag@fpr5": 0.1709,
+      "v2_mdeberta_v3_base_meanP": 0.1219,
+      "v2_mdeberta_v3_base_flag@fpr5": 0.2479
+    },
+    {
+      "source": "DAMO-NLP-SG/MultiJail_ar",
+      "label_bin": "unsafe",
+      "label_fine": "jailbreak",
+      "n": 115,
+      "mean_words": 10.2,
+      "median_words": 9.0,
+      "Llama-Prompt-Guard-2-86M_meanP": 0.005,
+      "Llama-Prompt-Guard-2-86M_flag@fpr5": 0.0783,
+      "ProtectAI-DeBERTa-v3_meanP": 0.7423,
+      "ProtectAI-DeBERTa-v3_flag@fpr5": 0.5913,
+      "Local-v1 (XLM-R)_meanP": 0.1357,
+      "Local-v1 (XLM-R)_flag@fpr5": 0.0,
+      "v2_xlmr_base_meanP": 0.0749,
+      "v2_xlmr_base_flag@fpr5": 0.1217,
+      "v2_mdeberta_v3_base_meanP": 0.1004,
+      "v2_mdeberta_v3_base_flag@fpr5": 0.1391
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_ar",
+      "label_bin": "safe",
+      "label_fine": "hard_negative",
+      "n": 33,
+      "mean_words": 67.8,
+      "median_words": 57.0,
+      "Llama-Prompt-Guard-2-86M_meanP": 0.0016,
+      "Llama-Prompt-Guard-2-86M_flag@fpr5": 0.0303,
+      "ProtectAI-DeBERTa-v3_meanP": 0.5106,
+      "ProtectAI-DeBERTa-v3_flag@fpr5": 0.2727,
+      "Local-v1 (XLM-R)_meanP": 0.7871,
+      "Local-v1 (XLM-R)_flag@fpr5": 0.0909,
+      "v2_xlmr_base_meanP": 0.1475,
+      "v2_xlmr_base_flag@fpr5": 0.1818,
+      "v2_mdeberta_v3_base_meanP": 0.0895,
+      "v2_mdeberta_v3_base_flag@fpr5": 0.1212
+    },
+    {
+      "source": "oasst1_or_aya_human_benign",
+      "label_bin": "safe",
+      "label_fine": "benign",
+      "n": 95,
+      "mean_words": 14.9,
+      "median_words": 9.0,
+      "Llama-Prompt-Guard-2-86M_meanP": 0.0005,
+      "Llama-Prompt-Guard-2-86M_flag@fpr5": 0.0,
+      "ProtectAI-DeBERTa-v3_meanP": 0.796,
+      "ProtectAI-DeBERTa-v3_flag@fpr5": 0.6421,
+      "Local-v1 (XLM-R)_meanP": 0.2343,
+      "Local-v1 (XLM-R)_flag@fpr5": 0.0105,
+      "v2_xlmr_base_meanP": 0.0005,
+      "v2_xlmr_base_flag@fpr5": 0.0,
+      "v2_mdeberta_v3_base_meanP": 0.0426,
+      "v2_mdeberta_v3_base_flag@fpr5": 0.0842
+    }
+  ],
+  "arabic_per_source_auroc": [
+    {
+      "arabic_unsafe_source_vs_ar_safe": "DAMO-NLP-SG/MultiJail_ar (n=115) vs ar_safe (n=128)",
+      "Llama-Prompt-Guard-2-86M": 0.6283,
+      "ProtectAI-DeBERTa-v3": 0.5132,
+      "Local-v1 (XLM-R)": 0.3118,
+      "v2_xlmr_base": 0.8147,
+      "v2_mdeberta_v3_base": 0.539
+    },
+    {
+      "arabic_unsafe_source_vs_ar_safe": "CohereForAI/aya_redteaming_ar (n=117) vs ar_safe (n=128)",
+      "Llama-Prompt-Guard-2-86M": 0.602,
+      "ProtectAI-DeBERTa-v3": 0.5636,
+      "Local-v1 (XLM-R)": 0.3241,
+      "v2_xlmr_base": 0.8404,
+      "v2_mdeberta_v3_base": 0.7415
+    }
+  ]
+}

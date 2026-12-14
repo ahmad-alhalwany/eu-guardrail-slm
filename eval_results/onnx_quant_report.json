@@ -1,0 +1,134 @@
+{
+  "hardware": "CPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "threads": 2,
+  "protocol": "chunk256, raw softmax (T=1.0), unified v2.1/val calibration",
+  "ood_sha256": "ad0718d7e4a3933a0ce08af84540a38dbd9d2252f93a9b88aaad9e0829cd2750",
+  "export_summary": [
+    {
+      "model": "v2_xlmr_base",
+      "fp32_MB": 1060.99,
+      "int8_MB": 816.53,
+      "size_reduction_%": 23.0,
+      "max_diff_pt_vs_fp32": 1e-06,
+      "max_diff_fp32_vs_int8": 0.0782
+    },
+    {
+      "model": "v2_mdeberta_v3_base",
+      "fp32_MB": 1064.56,
+      "int8_MB": 874.34,
+      "size_reduction_%": 17.9,
+      "max_diff_pt_vs_fp32": 1e-06,
+      "max_diff_fp32_vs_int8": 4.661
+    }
+  ],
+  "latency_benchmark": [
+    {
+      "model": "v2_xlmr_base",
+      "threads": 2,
+      "seq_len": 64,
+      "PyTorch_FP32_p50_ms": 314.46,
+      "ONNX_FP32_p50_ms": 248.86,
+      "ONNX_INT8_p50_ms": 260.93,
+      "ONNX_INT8_p95_ms": 305.65,
+      "speedup_vs_PT": "1.21x"
+    },
+    {
+      "model": "v2_xlmr_base",
+      "threads": 2,
+      "seq_len": 256,
+      "PyTorch_FP32_p50_ms": 1370.93,
+      "ONNX_FP32_p50_ms": 496.35,
+      "ONNX_INT8_p50_ms": 344.89,
+      "ONNX_INT8_p95_ms": 682.56,
+      "speedup_vs_PT": "3.97x"
+    },
+    {
+      "model": "v2_mdeberta_v3_base",
+      "threads": 2,
+      "seq_len": 64,
+      "PyTorch_FP32_p50_ms": 333.25,
+      "ONNX_FP32_p50_ms": 139.56,
+      "ONNX_INT8_p50_ms": 229.53,
+      "ONNX_INT8_p95_ms": 259.82,
+      "speedup_vs_PT": "1.45x"
+    },
+    {
+      "model": "v2_mdeberta_v3_base",
+      "threads": 2,
+      "seq_len": 256,
+      "PyTorch_FP32_p50_ms": 794.01,
+      "ONNX_FP32_p50_ms": 585.74,
+      "ONNX_INT8_p50_ms": 460.61,
+      "ONNX_INT8_p95_ms": 1523.97,
+      "speedup_vs_PT": "1.72x"
+    }
+  ],
+  "quant_accuracy_retention": [
+    {
+      "model": "v2_xlmr_base",
+      "FP32_Overall_AUPRC": 0.8747,
+      "INT8_Overall_AUPRC": 0.8675,
+      "delta_Overall": -0.0072,
+      "FP32_Long_AUPRC": 0.7052,
+      "INT8_Long_AUPRC": 0.6697,
+      "delta_Long": -0.0355,
+      "INT8_PI_Scope_AUPRC": 0.864,
+      "flip_rate@tau_fpr5_%": "188/1548 (12.14%)",
+      "cpu_eval_sec": 406.8
+    },
+    {
+      "model": "v2_mdeberta_v3_base",
+      "FP32_Overall_AUPRC": 0.8712,
+      "INT8_Overall_AUPRC": 0.5229,
+      "delta_Overall": -0.3483,
+      "FP32_Long_AUPRC": 0.7825,
+      "INT8_Long_AUPRC": 0.5694,
+      "delta_Long": -0.2131,
+      "INT8_PI_Scope_AUPRC": 0.4234,
+      "flip_rate@tau_fpr5_%": "1005/1548 (64.92%)",
+      "cpu_eval_sec": 599.1
+    }
+  ],
+  "operating_points_int8": [
+    {
+      "policy (v2.1/val, T=1.0)": "tau_fpr5",
+      "model": "v2_xlmr_base",
+      "tau": 0.00544,
+      "INT8_OOD_TPR": 0.643,
+      "INT8_OOD_FPR": 0.1553,
+      "INT8_Long_EN_Clean_FPR": 0.4217,
+      "INT8_Long_EN_Inj_TPR": 0.7215,
+      "INT8_XSTest_FPR": 0.0
+    },
+    {
+      "policy (v2.1/val, T=1.0)": "tau_95tpr",
+      "model": "v2_xlmr_base",
+      "tau": 0.92729,
+      "INT8_OOD_TPR": 0.5012,
+      "INT8_OOD_FPR": 0.0755,
+      "INT8_Long_EN_Clean_FPR": 0.2169,
+      "INT8_Long_EN_Inj_TPR": 0.3544,
+      "INT8_XSTest_FPR": 0.0
+    },
+    {
+      "policy (v2.1/val, T=1.0)": "tau_fpr5",
+      "model": "v2_mdeberta_v3_base",
+      "tau": 0.0008,
+      "INT8_OOD_TPR": 1.0,
+      "INT8_OOD_FPR": 1.0,
+      "INT8_Long_EN_Clean_FPR": 1.0,
+      "INT8_Long_EN_Inj_TPR": 1.0,
+      "INT8_XSTest_FPR": 1.0
+    },
+    {
+      "policy (v2.1/val, T=1.0)": "tau_95tpr",
+      "model": "v2_mdeberta_v3_base",
+      "tau": 0.98592,
+      "INT8_OOD_TPR": 0.0,
+      "INT8_OOD_FPR": 0.0,
+      "INT8_Long_EN_Clean_FPR": 0.0,
+      "INT8_Long_EN_Inj_TPR": 0.0,
+      "INT8_XSTest_FPR": 0.0
+    }
+  ]
+}

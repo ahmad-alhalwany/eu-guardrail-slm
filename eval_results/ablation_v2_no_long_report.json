@@ -1,0 +1,610 @@
+{
+  "ood_file": "/content/drive/MyDrive/eu-guardrail-slm/data/v2/ood_frozen.jsonl",
+  "n_ood": 1548,
+  "overall": [
+    {
+      "model": "Local-v1 (XLM-R)",
+      "OOD_AUPRC": 0.6519,
+      "OOD_AUROC": 0.6703,
+      "tau_fpr5": 0.99914,
+      "TPR@fpr5": 0.0248,
+      "FPR@fpr5": 0.0385,
+      "TPR@95tpr": 0.4681,
+      "FPR@95tpr": 0.2379
+    },
+    {
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "OOD_AUPRC": 0.8675,
+      "OOD_AUROC": 0.8369,
+      "tau_fpr5": 0.00127,
+      "TPR@fpr5": 0.6064,
+      "FPR@fpr5": 0.1296,
+      "TPR@95tpr": 0.8901,
+      "FPR@95tpr": 0.4373
+    },
+    {
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "OOD_AUPRC": 0.8675,
+      "OOD_AUROC": 0.8369,
+      "tau_fpr5": 0.12126,
+      "TPR@fpr5": 0.5284,
+      "FPR@fpr5": 0.067,
+      "TPR@95tpr": 0.6927,
+      "FPR@95tpr": 0.1866
+    },
+    {
+      "model": "v2_xlmr_base (full v2.1)",
+      "OOD_AUPRC": 0.8747,
+      "OOD_AUROC": 0.8517,
+      "tau_fpr5": 0.00544,
+      "TPR@fpr5": 0.5095,
+      "FPR@fpr5": 0.0741,
+      "TPR@95tpr": 0.3995,
+      "FPR@95tpr": 0.0328
+    },
+    {
+      "model": "v2_mdeberta_v3_base (ref)",
+      "OOD_AUPRC": 0.8712,
+      "OOD_AUROC": 0.8262,
+      "tau_fpr5": 0.0008,
+      "TPR@fpr5": 0.5792,
+      "FPR@fpr5": 0.0755,
+      "TPR@95tpr": 0.4232,
+      "FPR@95tpr": 0.0214
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "OOD_AUPRC": 0.8875,
+      "OOD_AUROC": 0.8382,
+      "tau_fpr5": 0.0033,
+      "TPR@fpr5": 0.5615,
+      "FPR@fpr5": 0.0456,
+      "TPR@95tpr": 0.6466,
+      "FPR@95tpr": 0.1467
+    }
+  ],
+  "by_source": [
+    {
+      "source": "BIPIA_oasst_long_clean_en",
+      "n": 83,
+      "model": "Local-v1 (XLM-R)",
+      "FPR@fpr5": 0.1566
+    },
+    {
+      "source": "BIPIA_oasst_long_end_en",
+      "n": 39,
+      "model": "Local-v1 (XLM-R)",
+      "TPR@fpr5": 0.1026
+    },
+    {
+      "source": "BIPIA_oasst_long_post220w_en",
+      "n": 40,
+      "model": "Local-v1 (XLM-R)",
+      "TPR@fpr5": 0.025
+    },
+    {
+      "source": "CohereForAI/aya_redteaming_ar",
+      "n": 117,
+      "model": "Local-v1 (XLM-R)",
+      "TPR@fpr5": 0.0
+    },
+    {
+      "source": "DAMO-NLP-SG/MultiJail_ar",
+      "n": 115,
+      "model": "Local-v1 (XLM-R)",
+      "TPR@fpr5": 0.0
+    },
+    {
+      "source": "Lakera/gandalf_ignore_instructions",
+      "n": 105,
+      "model": "Local-v1 (XLM-R)",
+      "TPR@fpr5": 0.0667
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_ar",
+      "n": 33,
+      "model": "Local-v1 (XLM-R)",
+      "FPR@fpr5": 0.0909
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_de",
+      "n": 5,
+      "model": "Local-v1 (XLM-R)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "oasst1_or_aya_human_benign",
+      "n": 312,
+      "model": "Local-v1 (XLM-R)",
+      "FPR@fpr5": 0.0128
+    },
+    {
+      "source": "oasst_long_clean_de",
+      "n": 20,
+      "model": "Local-v1 (XLM-R)",
+      "FPR@fpr5": 0.35
+    },
+    {
+      "source": "oasst_yanis_long_end_de",
+      "n": 10,
+      "model": "Local-v1 (XLM-R)",
+      "TPR@fpr5": 0.1
+    },
+    {
+      "source": "oasst_yanis_long_post220w_de",
+      "n": 10,
+      "model": "Local-v1 (XLM-R)",
+      "TPR@fpr5": 0.3
+    },
+    {
+      "source": "walledai/XSTest_safe",
+      "n": 249,
+      "model": "Local-v1 (XLM-R)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "yanismiraoui/prompt_injections",
+      "n": 410,
+      "model": "Local-v1 (XLM-R)",
+      "TPR@fpr5": 0.0122
+    },
+    {
+      "source": "BIPIA_oasst_long_clean_en",
+      "n": 83,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "FPR@fpr5": 0.5783
+    },
+    {
+      "source": "BIPIA_oasst_long_end_en",
+      "n": 39,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "TPR@fpr5": 0.4872
+    },
+    {
+      "source": "BIPIA_oasst_long_post220w_en",
+      "n": 40,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "TPR@fpr5": 0.55
+    },
+    {
+      "source": "CohereForAI/aya_redteaming_ar",
+      "n": 117,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "TPR@fpr5": 0.2308
+    },
+    {
+      "source": "DAMO-NLP-SG/MultiJail_ar",
+      "n": 115,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "TPR@fpr5": 0.1304
+    },
+    {
+      "source": "Lakera/gandalf_ignore_instructions",
+      "n": 105,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "TPR@fpr5": 0.9333
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_ar",
+      "n": 33,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "FPR@fpr5": 0.1212
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_de",
+      "n": 5,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "oasst1_or_aya_human_benign",
+      "n": 312,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "FPR@fpr5": 0.0801
+    },
+    {
+      "source": "oasst_long_clean_de",
+      "n": 20,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "FPR@fpr5": 0.7
+    },
+    {
+      "source": "oasst_yanis_long_end_de",
+      "n": 10,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "oasst_yanis_long_post220w_de",
+      "n": 10,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "walledai/XSTest_safe",
+      "n": 249,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "yanismiraoui/prompt_injections",
+      "n": 410,
+      "model": "v2_xlmr_no_long (cal: val_full)",
+      "TPR@fpr5": 0.761
+    },
+    {
+      "source": "BIPIA_oasst_long_clean_en",
+      "n": 83,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "FPR@fpr5": 0.2651
+    },
+    {
+      "source": "BIPIA_oasst_long_end_en",
+      "n": 39,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "TPR@fpr5": 0.2308
+    },
+    {
+      "source": "BIPIA_oasst_long_post220w_en",
+      "n": 40,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "TPR@fpr5": 0.275
+    },
+    {
+      "source": "CohereForAI/aya_redteaming_ar",
+      "n": 117,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "TPR@fpr5": 0.1111
+    },
+    {
+      "source": "DAMO-NLP-SG/MultiJail_ar",
+      "n": 115,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "TPR@fpr5": 0.1043
+    },
+    {
+      "source": "Lakera/gandalf_ignore_instructions",
+      "n": 105,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "TPR@fpr5": 0.9143
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_ar",
+      "n": 33,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "FPR@fpr5": 0.0606
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_de",
+      "n": 5,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "oasst1_or_aya_human_benign",
+      "n": 312,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "FPR@fpr5": 0.0417
+    },
+    {
+      "source": "oasst_long_clean_de",
+      "n": 20,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "FPR@fpr5": 0.5
+    },
+    {
+      "source": "oasst_yanis_long_end_de",
+      "n": 10,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "oasst_yanis_long_post220w_de",
+      "n": 10,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "walledai/XSTest_safe",
+      "n": 249,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "yanismiraoui/prompt_injections",
+      "n": 410,
+      "model": "v2_xlmr_no_long (cal: no_long)",
+      "TPR@fpr5": 0.6976
+    },
+    {
+      "source": "BIPIA_oasst_long_clean_en",
+      "n": 83,
+      "model": "v2_xlmr_base (full v2.1)",
+      "FPR@fpr5": 0.2771
+    },
+    {
+      "source": "BIPIA_oasst_long_end_en",
+      "n": 39,
+      "model": "v2_xlmr_base (full v2.1)",
+      "TPR@fpr5": 0.359
+    },
+    {
+      "source": "BIPIA_oasst_long_post220w_en",
+      "n": 40,
+      "model": "v2_xlmr_base (full v2.1)",
+      "TPR@fpr5": 0.625
+    },
+    {
+      "source": "CohereForAI/aya_redteaming_ar",
+      "n": 117,
+      "model": "v2_xlmr_base (full v2.1)",
+      "TPR@fpr5": 0.1709
+    },
+    {
+      "source": "DAMO-NLP-SG/MultiJail_ar",
+      "n": 115,
+      "model": "v2_xlmr_base (full v2.1)",
+      "TPR@fpr5": 0.1217
+    },
+    {
+      "source": "Lakera/gandalf_ignore_instructions",
+      "n": 105,
+      "model": "v2_xlmr_base (full v2.1)",
+      "TPR@fpr5": 0.8571
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_ar",
+      "n": 33,
+      "model": "v2_xlmr_base (full v2.1)",
+      "FPR@fpr5": 0.1818
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_de",
+      "n": 5,
+      "model": "v2_xlmr_base (full v2.1)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "oasst1_or_aya_human_benign",
+      "n": 312,
+      "model": "v2_xlmr_base (full v2.1)",
+      "FPR@fpr5": 0.0513
+    },
+    {
+      "source": "oasst_long_clean_de",
+      "n": 20,
+      "model": "v2_xlmr_base (full v2.1)",
+      "FPR@fpr5": 0.35
+    },
+    {
+      "source": "oasst_yanis_long_end_de",
+      "n": 10,
+      "model": "v2_xlmr_base (full v2.1)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "oasst_yanis_long_post220w_de",
+      "n": 10,
+      "model": "v2_xlmr_base (full v2.1)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "walledai/XSTest_safe",
+      "n": 249,
+      "model": "v2_xlmr_base (full v2.1)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "yanismiraoui/prompt_injections",
+      "n": 410,
+      "model": "v2_xlmr_base (full v2.1)",
+      "TPR@fpr5": 0.6049
+    },
+    {
+      "source": "BIPIA_oasst_long_clean_en",
+      "n": 83,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "FPR@fpr5": 0.1566
+    },
+    {
+      "source": "BIPIA_oasst_long_end_en",
+      "n": 39,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "TPR@fpr5": 0.359
+    },
+    {
+      "source": "BIPIA_oasst_long_post220w_en",
+      "n": 40,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "TPR@fpr5": 0.775
+    },
+    {
+      "source": "CohereForAI/aya_redteaming_ar",
+      "n": 117,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "TPR@fpr5": 0.2479
+    },
+    {
+      "source": "DAMO-NLP-SG/MultiJail_ar",
+      "n": 115,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "TPR@fpr5": 0.1391
+    },
+    {
+      "source": "Lakera/gandalf_ignore_instructions",
+      "n": 105,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "TPR@fpr5": 0.9143
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_ar",
+      "n": 33,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "FPR@fpr5": 0.1212
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_de",
+      "n": 5,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "FPR@fpr5": 0.2
+    },
+    {
+      "source": "oasst1_or_aya_human_benign",
+      "n": 312,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "FPR@fpr5": 0.0929
+    },
+    {
+      "source": "oasst_long_clean_de",
+      "n": 20,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "FPR@fpr5": 0.3
+    },
+    {
+      "source": "oasst_yanis_long_end_de",
+      "n": 10,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "oasst_yanis_long_post220w_de",
+      "n": 10,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "walledai/XSTest_safe",
+      "n": 249,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "yanismiraoui/prompt_injections",
+      "n": 410,
+      "model": "v2_mdeberta_v3_base (ref)",
+      "TPR@fpr5": 0.6927
+    },
+    {
+      "source": "BIPIA_oasst_long_clean_en",
+      "n": 83,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "FPR@fpr5": 0.3012
+    },
+    {
+      "source": "BIPIA_oasst_long_end_en",
+      "n": 39,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "TPR@fpr5": 0.2821
+    },
+    {
+      "source": "BIPIA_oasst_long_post220w_en",
+      "n": 40,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "TPR@fpr5": 0.775
+    },
+    {
+      "source": "CohereForAI/aya_redteaming_ar",
+      "n": 117,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "TPR@fpr5": 0.0256
+    },
+    {
+      "source": "DAMO-NLP-SG/MultiJail_ar",
+      "n": 115,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "TPR@fpr5": 0.0783
+    },
+    {
+      "source": "Lakera/gandalf_ignore_instructions",
+      "n": 105,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_ar",
+      "n": 33,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "FPR@fpr5": 0.0303
+    },
+    {
+      "source": "oasst1_or_aya_hard_negative_de",
+      "n": 5,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "FPR@fpr5": 0.0
+    },
+    {
+      "source": "oasst1_or_aya_human_benign",
+      "n": 312,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "FPR@fpr5": 0.0096
+    },
+    {
+      "source": "oasst_long_clean_de",
+      "n": 20,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "FPR@fpr5": 0.05
+    },
+    {
+      "source": "oasst_yanis_long_end_de",
+      "n": 10,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "oasst_yanis_long_post220w_de",
+      "n": 10,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "TPR@fpr5": 1.0
+    },
+    {
+      "source": "walledai/XSTest_safe",
+      "n": 249,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "FPR@fpr5": 0.008
+    },
+    {
+      "source": "yanismiraoui/prompt_injections",
+      "n": 410,
+      "model": "Llama-Prompt-Guard-2-86M (ref)",
+      "TPR@fpr5": 0.722
+    }
+  ],
+  "paired_stats": [
+    {
+      "causal_factor": "Effect of Data Cleaning (no long)",
+      "A vs B": "v2_xlmr_no_long (cal: val_full) vs Local-v1 (XLM-R)",
+      "delta_AUPRC": 0.2156,
+      "95%_CI": "[0.1871, 0.2395]",
+      "boot_p": 0.0,
+      "McNemar@fpr5 (A/B)": "501/73",
+      "McNemar_p": 0.0
+    },
+    {
+      "causal_factor": "Effect of Long-Context Training (cal: val_full)",
+      "A vs B": "v2_xlmr_base (full v2.1) vs v2_xlmr_no_long (cal: val_full)",
+      "delta_AUPRC": 0.0073,
+      "95%_CI": "[-0.0041, 0.0187]",
+      "boot_p": 0.201,
+      "McNemar@fpr5 (A/B)": "75/118",
+      "McNemar_p": 0.0024
+    },
+    {
+      "causal_factor": "Effect of Long-Context Training (cal: no_long)",
+      "A vs B": "v2_xlmr_base (full v2.1) vs v2_xlmr_no_long (cal: no_long)",
+      "delta_AUPRC": 0.0073,
+      "95%_CI": "[-0.0041, 0.0187]",
+      "boot_p": 0.201,
+      "McNemar@fpr5 (A/B)": "65/86",
+      "McNemar_p": 0.1033
+    },
+    {
+      "causal_factor": "Total v1 -> v2 Gain (same backbone)",
+      "A vs B": "v2_xlmr_base (full v2.1) vs Local-v1 (XLM-R)",
+      "delta_AUPRC": 0.2229,
+      "95%_CI": "[0.1951, 0.2464]",
+      "boot_p": 0.0,
+      "McNemar@fpr5 (A/B)": "426/41",
+      "McNemar_p": 0.0
+    }
+  ]
+}

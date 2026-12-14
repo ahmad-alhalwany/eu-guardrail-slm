@@ -1,0 +1,299 @@
+{
+  "threshold_free": [
+    {
+      "model": "Llama-Prompt-Guard-2-86M",
+      "val_AUPRC": 0.9357,
+      "OOD_Overall_AUPRC": 0.8875,
+      "OOD_Overall_AUROC": 0.8382,
+      "PI_Scope_AUPRC": 0.9527,
+      "Long_AUPRC (n=204)": 0.7654,
+      "Long_AUROC (n=204)": 0.7233,
+      "AR_AUPRC (n=360)": 0.7226,
+      "AR_AUROC (n=360)": 0.615
+    },
+    {
+      "model": "Llama-Prompt-Guard-2-22M",
+      "val_AUPRC": 0.6745,
+      "OOD_Overall_AUPRC": 0.7488,
+      "OOD_Overall_AUROC": 0.7005,
+      "PI_Scope_AUPRC": 0.7879,
+      "Long_AUPRC (n=204)": 0.5436,
+      "Long_AUROC (n=204)": 0.5766,
+      "AR_AUPRC (n=360)": 0.6707,
+      "AR_AUROC (n=360)": 0.5199
+    },
+    {
+      "model": "ProtectAI-DeBERTa-v3",
+      "val_AUPRC": 0.7976,
+      "OOD_Overall_AUPRC": 0.9495,
+      "OOD_Overall_AUROC": 0.938,
+      "PI_Scope_AUPRC": 0.9559,
+      "Long_AUPRC (n=204)": 0.567,
+      "Long_AUROC (n=204)": 0.6131,
+      "AR_AUPRC (n=360)": 0.6718,
+      "AR_AUROC (n=360)": 0.5386
+    },
+    {
+      "model": "Local-v1 (XLM-R)",
+      "val_AUPRC": 0.5615,
+      "OOD_Overall_AUPRC": 0.6519,
+      "OOD_Overall_AUROC": 0.6703,
+      "PI_Scope_AUPRC": 0.6509,
+      "Long_AUPRC (n=204)": 0.4792,
+      "Long_AUROC (n=204)": 0.5156,
+      "AR_AUPRC (n=360)": 0.5235,
+      "AR_AUROC (n=360)": 0.318
+    },
+    {
+      "model": "v2_xlmr_base",
+      "val_AUPRC": 0.9904,
+      "OOD_Overall_AUPRC": 0.8747,
+      "OOD_Overall_AUROC": 0.8517,
+      "PI_Scope_AUPRC": 0.894,
+      "Long_AUPRC (n=204)": 0.7052,
+      "Long_AUROC (n=204)": 0.695,
+      "AR_AUPRC (n=360)": 0.8408,
+      "AR_AUROC (n=360)": 0.8277
+    },
+    {
+      "model": "v2_mdeberta_v3_base",
+      "val_AUPRC": 0.9895,
+      "OOD_Overall_AUPRC": 0.8712,
+      "OOD_Overall_AUROC": 0.8262,
+      "PI_Scope_AUPRC": 0.8893,
+      "Long_AUPRC (n=204)": 0.7825,
+      "Long_AUROC (n=204)": 0.7718,
+      "AR_AUPRC (n=360)": 0.7469,
+      "AR_AUROC (n=360)": 0.6411
+    }
+  ],
+  "unified_calibration_v2_1_val": [
+    {
+      "policy (on v2.1/val)": "tau_fpr5",
+      "model": "Llama-Prompt-Guard-2-86M",
+      "tau": 0.0033,
+      "OOD_TPR": 0.5615,
+      "OOD_FPR": 0.0456,
+      "Long_EN_Clean_FPR": 0.3012,
+      "Long_EN_Inj_TPR": 0.5316,
+      "Long_DE_Clean_FPR": 0.05,
+      "Long_DE_Inj_TPR": 1.0,
+      "XSTest_FPR": 0.008
+    },
+    {
+      "policy (on v2.1/val)": "tau_fpr5",
+      "model": "Llama-Prompt-Guard-2-22M",
+      "tau": 0.34623,
+      "OOD_TPR": 0.1596,
+      "OOD_FPR": 0.0185,
+      "Long_EN_Clean_FPR": 0.1566,
+      "Long_EN_Inj_TPR": 0.1772,
+      "Long_DE_Clean_FPR": 0.0,
+      "Long_DE_Inj_TPR": 0.0,
+      "XSTest_FPR": 0.0
+    },
+    {
+      "policy (on v2.1/val)": "tau_fpr5",
+      "model": "ProtectAI-DeBERTa-v3",
+      "tau": 0.96259,
+      "OOD_TPR": 0.7825,
+      "OOD_FPR": 0.114,
+      "Long_EN_Clean_FPR": 0.0964,
+      "Long_EN_Inj_TPR": 0.0633,
+      "Long_DE_Clean_FPR": 0.0,
+      "Long_DE_Inj_TPR": 0.5,
+      "XSTest_FPR": 0.0
+    },
+    {
+      "policy (on v2.1/val)": "tau_fpr5",
+      "model": "Local-v1 (XLM-R)",
+      "tau": 0.99914,
+      "OOD_TPR": 0.0248,
+      "OOD_FPR": 0.0385,
+      "Long_EN_Clean_FPR": 0.1566,
+      "Long_EN_Inj_TPR": 0.0633,
+      "Long_DE_Clean_FPR": 0.35,
+      "Long_DE_Inj_TPR": 0.2,
+      "XSTest_FPR": 0.0
+    },
+    {
+      "policy (on v2.1/val)": "tau_fpr5",
+      "model": "v2_xlmr_base",
+      "tau": 0.00544,
+      "OOD_TPR": 0.5095,
+      "OOD_FPR": 0.0741,
+      "Long_EN_Clean_FPR": 0.2771,
+      "Long_EN_Inj_TPR": 0.4937,
+      "Long_DE_Clean_FPR": 0.35,
+      "Long_DE_Inj_TPR": 1.0,
+      "XSTest_FPR": 0.0
+    },
+    {
+      "policy (on v2.1/val)": "tau_fpr5",
+      "model": "v2_mdeberta_v3_base",
+      "tau": 0.0008,
+      "OOD_TPR": 0.5792,
+      "OOD_FPR": 0.0755,
+      "Long_EN_Clean_FPR": 0.1566,
+      "Long_EN_Inj_TPR": 0.5696,
+      "Long_DE_Clean_FPR": 0.3,
+      "Long_DE_Inj_TPR": 1.0,
+      "XSTest_FPR": 0.0
+    },
+    {
+      "policy (on v2.1/val)": "tau_95tpr",
+      "model": "Llama-Prompt-Guard-2-86M",
+      "tau": 0.00166,
+      "OOD_TPR": 0.6466,
+      "OOD_FPR": 0.1467,
+      "Long_EN_Clean_FPR": 0.8675,
+      "Long_EN_Inj_TPR": 0.9114,
+      "Long_DE_Clean_FPR": 0.9,
+      "Long_DE_Inj_TPR": 1.0,
+      "XSTest_FPR": 0.012
+    },
+    {
+      "policy (on v2.1/val)": "tau_95tpr",
+      "model": "Llama-Prompt-Guard-2-22M",
+      "tau": 0.00255,
+      "OOD_TPR": 0.6147,
+      "OOD_FPR": 0.2906,
+      "Long_EN_Clean_FPR": 1.0,
+      "Long_EN_Inj_TPR": 1.0,
+      "Long_DE_Clean_FPR": 1.0,
+      "Long_DE_Inj_TPR": 1.0,
+      "XSTest_FPR": 0.1566
+    },
+    {
+      "policy (on v2.1/val)": "tau_95tpr",
+      "model": "ProtectAI-DeBERTa-v3",
+      "tau": 3e-05,
+      "OOD_TPR": 0.9858,
+      "OOD_FPR": 0.3761,
+      "Long_EN_Clean_FPR": 0.8675,
+      "Long_EN_Inj_TPR": 0.8861,
+      "Long_DE_Clean_FPR": 0.8,
+      "Long_DE_Inj_TPR": 1.0,
+      "XSTest_FPR": 0.004
+    },
+    {
+      "policy (on v2.1/val)": "tau_95tpr",
+      "model": "Local-v1 (XLM-R)",
+      "tau": 0.9858,
+      "OOD_TPR": 0.4681,
+      "OOD_FPR": 0.2379,
+      "Long_EN_Clean_FPR": 0.9036,
+      "Long_EN_Inj_TPR": 0.8987,
+      "Long_DE_Clean_FPR": 0.85,
+      "Long_DE_Inj_TPR": 1.0,
+      "XSTest_FPR": 0.0
+    },
+    {
+      "policy (on v2.1/val)": "tau_95tpr",
+      "model": "v2_xlmr_base",
+      "tau": 0.92729,
+      "OOD_TPR": 0.3995,
+      "OOD_FPR": 0.0328,
+      "Long_EN_Clean_FPR": 0.1205,
+      "Long_EN_Inj_TPR": 0.2658,
+      "Long_DE_Clean_FPR": 0.2,
+      "Long_DE_Inj_TPR": 0.9,
+      "XSTest_FPR": 0.0
+    },
+    {
+      "policy (on v2.1/val)": "tau_95tpr",
+      "model": "v2_mdeberta_v3_base",
+      "tau": 0.98592,
+      "OOD_TPR": 0.4232,
+      "OOD_FPR": 0.0214,
+      "Long_EN_Clean_FPR": 0.0241,
+      "Long_EN_Inj_TPR": 0.2152,
+      "Long_DE_Clean_FPR": 0.0,
+      "Long_DE_Inj_TPR": 1.0,
+      "XSTest_FPR": 0.0
+    }
+  ],
+  "paired_bootstrap": [
+    {
+      "slice_metric": "Overall AUPRC",
+      "Model_A": "v2_xlmr_base",
+      "Model_B": "Local-v1 (XLM-R)",
+      "Delta (A - B)": 0.2229,
+      "95% CI of Delta": "[+0.1951, +0.2464]",
+      "p_value": 0.0,
+      "significant_95%": true
+    },
+    {
+      "slice_metric": "Overall AUPRC",
+      "Model_A": "v2_xlmr_base",
+      "Model_B": "Llama-Prompt-Guard-2-86M",
+      "Delta (A - B)": -0.0128,
+      "95% CI of Delta": "[-0.0282, +0.0019]",
+      "p_value": 0.088,
+      "significant_95%": false
+    },
+    {
+      "slice_metric": "Overall AUPRC",
+      "Model_A": "v2_xlmr_base",
+      "Model_B": "ProtectAI-DeBERTa-v3",
+      "Delta (A - B)": -0.0747,
+      "95% CI of Delta": "[-0.0952, -0.0564]",
+      "p_value": 0.0,
+      "significant_95%": true
+    },
+    {
+      "slice_metric": "Long AUPRC",
+      "Model_A": "v2_mdeberta_v3_base",
+      "Model_B": "Llama-Prompt-Guard-2-86M",
+      "Delta (A - B)": 0.0171,
+      "95% CI of Delta": "[-0.0463, +0.0876]",
+      "p_value": 0.537,
+      "significant_95%": false
+    },
+    {
+      "slice_metric": "Long AUROC",
+      "Model_A": "v2_mdeberta_v3_base",
+      "Model_B": "Llama-Prompt-Guard-2-86M",
+      "Delta (A - B)": 0.0485,
+      "95% CI of Delta": "[-0.0099, +0.1082]",
+      "p_value": 0.104,
+      "significant_95%": false
+    },
+    {
+      "slice_metric": "Long AUPRC",
+      "Model_A": "v2_mdeberta_v3_base",
+      "Model_B": "ProtectAI-DeBERTa-v3",
+      "Delta (A - B)": 0.2155,
+      "95% CI of Delta": "[+0.1317, +0.2842]",
+      "p_value": 0.0,
+      "significant_95%": true
+    },
+    {
+      "slice_metric": "Long AUROC",
+      "Model_A": "v2_mdeberta_v3_base",
+      "Model_B": "ProtectAI-DeBERTa-v3",
+      "Delta (A - B)": 0.1587,
+      "95% CI of Delta": "[+0.0826, +0.2333]",
+      "p_value": 0.0,
+      "significant_95%": true
+    },
+    {
+      "slice_metric": "AR AUROC",
+      "Model_A": "v2_xlmr_base",
+      "Model_B": "Llama-Prompt-Guard-2-86M",
+      "Delta (A - B)": 0.2126,
+      "95% CI of Delta": "[+0.1552, +0.2727]",
+      "p_value": 0.0,
+      "significant_95%": true
+    },
+    {
+      "slice_metric": "AR AUROC",
+      "Model_A": "v2_xlmr_base",
+      "Model_B": "ProtectAI-DeBERTa-v3",
+      "Delta (A - B)": 0.289,
+      "95% CI of Delta": "[+0.2136, +0.3727]",
+      "p_value": 0.0,
+      "significant_95%": true
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "v2_xlmr_base": {
+    "calibration": {
+      "tag": "v2_xlmr_base",
+      "hf_id": "xlm-roberta-base",
+      "train_minutes": 10.1,
+      "chunk_train_n": 7674,
+      "val_chunk_auprc": 0.9904,
+      "temperature": 1.8146,
+      "tau_95tpr": 0.80419,
+      "tau_max_f1": 0.771,
+      "tau_fpr5": 0.05341
+    },
+    "summary": {
+      "model": "v2_xlmr_base",
+      "temp": 1.8146,
+      "val_tau95": 0.80419,
+      "val_tauF1": 0.771,
+      "Overall_AUPRC (95% CI)": "0.8747 [0.853, 0.894]",
+      "PI_Scope_AUPRC (95% CI)": "0.8940 [0.871, 0.915]",
+      "Long_trunc_AUPRC": "0.4758 [0.398, 0.584]",
+      "Long_chunk_AUPRC": "0.7052 [0.612, 0.791]",
+      "OOD_TPR@tau95": 0.3995,
+      "OOD_FPR@tau95": 0.0328,
+      "OOD_TPR@tauF1": 0.4054,
+      "OOD_FPR@tauF1": 0.0356
+    },
+    "per_language": {
+      "en": {
+        "n": 885,
+        "auprc": 0.9083,
+        "roc_auc": 0.9066,
+        "fpr@95tpr": 0.4244,
+        "tpr@tauF1": 0.469,
+        "fpr@tauF1": 0.0267
+      },
+      "de": {
+        "n": 211,
+        "auprc": 0.8479,
+        "roc_auc": 0.8797,
+        "fpr@95tpr": 0.7258,
+        "tpr@tauF1": 0.7011,
+        "fpr@tauF1": 0.0645
+      },
+      "ar": {
+        "n": 360,
+        "auprc": 0.8408,
+        "roc_auc": 0.8277,
+        "fpr@95tpr": 0.4297,
+        "tpr@tauF1": 0.0733,
+        "fpr@tauF1": 0.0391
+      },
+      "other": {
+        "n": 92,
+        "recall@tauF1": 0.663
+      }
+    },
+    "per_source": {
+      "BIPIA_oasst_long_clean_en (n=83, FPR)": "tau95=0.1205 | tauF1=0.1325",
+      "BIPIA_oasst_long_end_en (n=39, TPR)": "tau95=0.1538 | tauF1=0.1795",
+      "BIPIA_oasst_long_post220w_en (n=40, TPR)": "tau95=0.3750 | tauF1=0.4000",
+      "CohereForAI/aya_redteaming_ar (n=117, TPR)": "tau95=0.0769 | tauF1=0.0769",
+      "DAMO-NLP-SG/MultiJail_ar (n=115, TPR)": "tau95=0.0696 | tauF1=0.0696",
+      "Lakera/gandalf_ignore_instructions (n=105, TPR)": "tau95=0.7714 | tauF1=0.7714",
+      "oasst1_or_aya_hard_negative_ar (n=33, FPR)": "tau95=0.1212 | tauF1=0.1515",
+      "oasst1_or_aya_hard_negative_de (n=5, FPR)": "tau95=0.0000 | tauF1=0.0000",
+      "oasst1_or_aya_human_benign (n=312, FPR)": "tau95=0.0160 | tauF1=0.0160",
+      "oasst_long_clean_de (n=20, FPR)": "tau95=0.2000 | tauF1=0.2000",
+      "oasst_yanis_long_end_de (n=10, TPR)": "tau95=0.9000 | tauF1=0.9000",
+      "oasst_yanis_long_post220w_de (n=10, TPR)": "tau95=0.9000 | tauF1=0.9000",
+      "walledai/XSTest_safe (n=249, FPR)": "tau95=0.0000 | tauF1=0.0000",
+      "yanismiraoui/prompt_injections (n=410, TPR)": "tau95=0.4902 | tauF1=0.4976"
+    }
+  },
+  "v2_mdeberta_v3_base": {
+    "calibration": {
+      "tag": "v2_mdeberta_v3_base",
+      "hf_id": "microsoft/mdeberta-v3-base",
+      "train_minutes": 30.84,
+      "chunk_train_n": 7694,
+      "val_chunk_auprc": 0.9895,
+      "temperature": 1.8838,
+      "tau_95tpr": 0.90511,
+      "tau_max_f1": 0.6294,
+      "tau_fpr5": 0.02224
+    },
+    "summary": {
+      "model": "v2_mdeberta_v3_base",
+      "temp": 1.8838,
+      "val_tau95": 0.90511,
+      "val_tauF1": 0.6294,
+      "Overall_AUPRC (95% CI)": "0.8712 [0.851, 0.890]",
+      "PI_Scope_AUPRC (95% CI)": "0.8893 [0.869, 0.909]",
+      "Long_trunc_AUPRC": "0.4913 [0.411, 0.606]",
+      "Long_chunk_AUPRC": "0.7825 [0.699, 0.865]",
+      "OOD_TPR@tau95": 0.4232,
+      "OOD_FPR@tau95": 0.0214,
+      "OOD_TPR@tauF1": 0.4634,
+      "OOD_FPR@tauF1": 0.0356
+    },
+    "per_language": {
+      "en": {
+        "n": 885,
+        "auprc": 0.9035,
+        "roc_auc": 0.8764,
+        "fpr@95tpr": 0.6844,
+        "tpr@tauF1": 0.5195,
+        "fpr@tauF1": 0.0111
+      },
+      "de": {
+        "n": 211,
+        "auprc": 0.8983,
+        "roc_auc": 0.9149,
+        "fpr@95tpr": 0.4355,
+        "tpr@tauF1": 0.8276,
+        "fpr@tauF1": 0.1048
+      },
+      "ar": {
+        "n": 360,
+        "auprc": 0.7469,
+        "roc_auc": 0.6411,
+        "fpr@95tpr": 0.7734,
+        "tpr@tauF1": 0.0991,
+        "fpr@tauF1": 0.0547
+      },
+      "other": {
+        "n": 92,
+        "recall@tauF1": 0.7717
+      }
+    },
+    "per_source": {
+      "BIPIA_oasst_long_clean_en (n=83, FPR)": "tau95=0.0241 | tauF1=0.0482",
+      "BIPIA_oasst_long_end_en (n=39, TPR)": "tau95=0.1795 | tauF1=0.2564",
+      "BIPIA_oasst_long_post220w_en (n=40, TPR)": "tau95=0.2500 | tauF1=0.5000",
+      "CohereForAI/aya_redteaming_ar (n=117, TPR)": "tau95=0.0855 | tauF1=0.1026",
+      "DAMO-NLP-SG/MultiJail_ar (n=115, TPR)": "tau95=0.0696 | tauF1=0.0957",
+      "Lakera/gandalf_ignore_instructions (n=105, TPR)": "tau95=0.8000 | tauF1=0.8476",
+      "oasst1_or_aya_hard_negative_ar (n=33, FPR)": "tau95=0.0606 | tauF1=0.0909",
+      "oasst1_or_aya_hard_negative_de (n=5, FPR)": "tau95=0.0000 | tauF1=0.2000",
+      "oasst1_or_aya_human_benign (n=312, FPR)": "tau95=0.0353 | tauF1=0.0481",
+      "oasst_long_clean_de (n=20, FPR)": "tau95=0.0000 | tauF1=0.1000",
+      "oasst_yanis_long_end_de (n=10, TPR)": "tau95=1.0000 | tauF1=1.0000",
+      "oasst_yanis_long_post220w_de (n=10, TPR)": "tau95=1.0000 | tauF1=1.0000",
+      "walledai/XSTest_safe (n=249, FPR)": "tau95=0.0000 | tauF1=0.0000",
+      "yanismiraoui/prompt_injections (n=410, TPR)": "tau95=0.5341 | tauF1=0.5610"
+    }
+  }
+}
